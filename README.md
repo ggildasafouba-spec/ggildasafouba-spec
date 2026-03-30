@@ -52,6 +52,22 @@ Je suis actuellement en recherche d’opportunités pour évoluer en tant que d�
 
 ---
 
+## 🚀 Projets principaux
+
+### 🍔 Restaurant Order System
+Application de gestion de commandes en temps réel (client / serveur / cuisine)
+
+👉 Demo : (https://restaurant-order-system-frontend-mvebjka27.vercel.app/)
+👉 Code : https://github.com/ggildasafouba-spec/restaurant-order-system
+
+---
+
+### 🚗 Application de Covoiturage
+Plateforme de mise en relation conducteurs / passagers
+
+👉 Demo : 
+👉 Code : https://github.com/ggildasafouba-spec/Projet_covoiturage
+
 ## 🎯 Objectif
 
 Devenir développeur full stack et participer à des projets innovants 🚀
